@@ -1,0 +1,16 @@
+{
+  "id": "com.paca.azuredevops",
+  "displayName": "Azure DevOps",
+  "description": "Azure DevOps Repos provider for Paca's Git integration: personal access token identities, repository access, credentials and service hooks.",
+  "version": "0.1.0",
+  "minCoreVersion": "v0.20.0",
+  "capabilities": ["git-provider"],
+  "permissions": ["db.read", "db.write"],
+  "backend": {
+    "allowedConfigKeys": ["ENCRYPTION_KEY"],
+    "allowedOutboundDomains": ["dev.azure.com", "vssps.dev.azure.com", "almsearch.dev.azure.com"],
+    "sensitiveFields": {
+      "azure_identities": ["token_enc", "read_token_enc", "webhook_secret_enc"]
+    }
+  }
+}
